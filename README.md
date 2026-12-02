@@ -10,7 +10,7 @@ The website is not connected to the database yet.
 
 ## Roadmap
 - [x] Landing page and database schema
-- [ ] Memory game
+- [x] Memory game
 - [ ] Chess (chess.js)
 - [ ] Tic Tac Toe
 - [ ] Java backend to save scores
